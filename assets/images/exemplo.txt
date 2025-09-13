@@ -1,0 +1,8 @@
+Coloque suas imagens personalizadas nesta pasta:
+
+1. placa-inicial.jpg ou placa-inicial.png - Imagem que aparecerá no primeiro modal
+2. estrelas-especial.jpg ou estrelas-especial.png - Imagem que aparecerá no modal das estrelas
+
+Tamanho recomendado: 400x300 pixels
+Formatos suportados: JPG, PNG
+

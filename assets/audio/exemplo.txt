@@ -1,0 +1,8 @@
+Coloque sua música de fundo nesta pasta:
+
+1. background-music.mp3 - Música que tocará durante o jogo
+
+Formatos suportados: MP3, WAV, OGG
+A música começará automaticamente quando o usuário clicar em "Prosseguir" no primeiro modal
+A música tocará em loop durante toda a experiência
+
